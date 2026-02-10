@@ -6,7 +6,6 @@ import { TaskForm } from '../components/tasks/TaskForm';
 import { TaskList } from '../components/tasks/TaskList';
 import { createTaskApi, deleteTaskApi, listTasksApi, updateTaskApi } from '../services/taskService';
 import type { Task, TaskStatus } from '../types/task';
-import { LoadingSpinner } from '../ui/LoadingSpinner';
 import { Card } from '../ui/Card';
 import { Skeleton } from '../ui/Skeleton';
 import { useAuth } from '../context/AuthContext';

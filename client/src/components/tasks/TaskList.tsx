@@ -1,8 +1,8 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { CheckSquare, Search } from 'lucide-react';
+import { CheckSquare } from 'lucide-react';
 import type { Task } from '../../types/task';
 import { TaskItem } from './TaskItem';
-import { Card } from '../../ui/Card';
+ 
 
 export function TaskList({
   tasks,

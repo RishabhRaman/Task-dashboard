@@ -1,7 +1,9 @@
-import type { ButtonHTMLAttributes } from 'react';
+import type { ComponentProps } from 'react';
 import { motion } from 'framer-motion';
 
-type Props = ButtonHTMLAttributes<HTMLButtonElement> & {
+type MotionButtonProps = ComponentProps<typeof motion.button>;
+
+type Props = MotionButtonProps & {
   variant?: 'primary' | 'secondary' | 'danger' | 'ghost';
   size?: 'sm' | 'md' | 'lg';
   isLoading?: boolean;

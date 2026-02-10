@@ -1,7 +1,7 @@
 import type { PropsWithChildren } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { CheckCircle2, Code, Database, Shield, Zap } from 'lucide-react';
+import { Code, Database, Shield, Zap } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 
 export function AuthShell({ children }: PropsWithChildren) {

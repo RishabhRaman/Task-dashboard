@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CheckCircle2, Circle, Trash2, Edit2, Calendar } from 'lucide-react';
+import { CheckCircle2, Circle, Trash2, Calendar } from 'lucide-react';
 import { motion } from 'framer-motion';
 import type { Task } from '../../types/task';
 import { Button } from '../../ui/Button';
